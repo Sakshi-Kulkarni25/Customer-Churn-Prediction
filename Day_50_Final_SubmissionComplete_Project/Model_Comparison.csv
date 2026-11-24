@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Logistic Regression,86.06%,73.72%,35.07%,47.53%,85.67%
+Decision Tree,76.69%,35.88%,37.50%,36.67%,61.39%
+Random Forest,84.25%,57.96%,45.49%,50.97%,82.06%

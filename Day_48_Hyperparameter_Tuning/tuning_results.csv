@@ -1,0 +1,16 @@
+Model,Metric,Before Tuning,After Tuning
+Logistic Regression,Accuracy,0.860625,0.860625
+Logistic Regression,Precision,0.737226,0.7372262773722628
+Logistic Regression,Recall,0.350694,0.3506944444444444
+Logistic Regression,F1-Score,0.475294,0.4752941176470588
+Logistic Regression,ROC-AUC,0.856691,0.856887279810298
+Decision Tree,Accuracy,0.766875,0.823125
+Decision Tree,Precision,0.3588,0.5146198830409356
+Decision Tree,Recall,0.375,0.3055555555555556
+Decision Tree,F1-Score,0.3667,0.38344226579520696
+Decision Tree,ROC-AUC,0.6139,0.7257103235094851
+Random Forest,Accuracy,0.8425,0.845625
+Random Forest,Precision,0.5796,0.6990291262135923
+Random Forest,Recall,0.4549,0.25
+Random Forest,F1-Score,0.5097,0.36828644501278773
+Random Forest,ROC-AUC,0.8206,0.8211818788109757
